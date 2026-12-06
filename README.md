@@ -57,12 +57,14 @@ Conducted an in-depth analysis of the Big Five Canadian banks' stock performance
 
 ---
 
-### COF CONSULTING | Software Development
+### COF CONSULTING | Technology & Financial Services Consulting
 **_Data Specialist_** | Lima, Peru | Jun 2024 – Present
 
-- Engineered end-to-end analytical solutions, from data modeling to dashboard development, automating key reporting processes and reducing manual effort by 40%.
-- Trained 30+ stakeholders across five key clients in effective data interpretation and analytical solution adoption.
-- Conducted continuous performance monitoring to ensure data reliability and solution integrity.
+- Developed end-to-end analytical solutions for financial institutions, including municipal savings and credit institutions (Cajas Municipales), microfinance institutions, and commercial banks.
+- Engineered data models, automated reporting processes, and interactive dashboards to support data-driven decision-making, reducing manual effort by 40%.
+- Collaborated with financial sector stakeholders to translate business requirements into customized analytical solutions, supporting operational efficiency and performance monitoring.
+- Trained 30+ stakeholders across five financial institutions in data interpretation and analytical tool adoption.
+- Ensured data reliability and solution integrity through continuous system monitoring and quality validation.
 
 ---
 
